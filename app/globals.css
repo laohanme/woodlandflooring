@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --parchment: #f5efe2;
+  --ivory: #fbf6ea;
+  --sand: #ece3cf;
+  --cream-border: #e6dcc3;
+  --warm-border: #d9cba7;
+  --walnut: #2a1608;
+  --espresso: #3e2414;
+  --chestnut: #5a3620;
+  --tan: #a67d4d;
+  --camel: #c39966;
+  --honey: #d9b887;
+  --olive-gray: #6b6459;
+  --stone-gray: #8f8778;
+  --warm-silver: #b8b09c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-parchment: var(--parchment);
+  --color-ivory: var(--ivory);
+  --color-sand: var(--sand);
+  --color-cream-border: var(--cream-border);
+  --color-warm-border: var(--warm-border);
+  --color-walnut: var(--walnut);
+  --color-espresso: var(--espresso);
+  --color-chestnut: var(--chestnut);
+  --color-tan: var(--tan);
+  --color-camel: var(--camel);
+  --color-honey: var(--honey);
+  --color-olive-gray: var(--olive-gray);
+  --color-stone-gray: var(--stone-gray);
+  --color-warm-silver: var(--warm-silver);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--parchment);
+  color: var(--espresso);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.plank-pattern {
+  background-color: var(--tan);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(42, 22, 8, 0.18) 0,
+      rgba(42, 22, 8, 0.18) 1px,
+      transparent 1px,
+      transparent 120px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(42, 22, 8, 0.08) 0,
+      rgba(42, 22, 8, 0.08) 1px,
+      transparent 1px,
+      transparent 22px
+    ),
+    linear-gradient(
+      180deg,
+      #b38759 0%,
+      #a67d4d 35%,
+      #8b6238 70%,
+      #a67d4d 100%
+    );
+}
+
+.herringbone {
+  background-color: var(--chestnut);
+  background-image:
+    linear-gradient(45deg, #3e2414 25%, transparent 25%),
+    linear-gradient(-45deg, #3e2414 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #8b6238 75%),
+    linear-gradient(-45deg, transparent 75%, #8b6238 75%);
+  background-size: 36px 36px;
+  background-position: 0 0, 0 18px, 18px -18px, -18px 0px;
 }

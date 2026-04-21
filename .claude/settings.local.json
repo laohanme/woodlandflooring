@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run *)",
+      "WebFetch(domain:share.google)",
+      "WebFetch(domain:www.instagram.com)",
+      "WebFetch(domain:www.google.com)",
+      "WebSearch",
+      "WebFetch(domain:woodlandflooring.com.my)",
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:web.facebook.com)",
+      "Bash(bun install *)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
