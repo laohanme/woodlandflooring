@@ -112,7 +112,7 @@ export type HomeContent = {
   whatsapp: WhatsAppContent;
 };
 
-const LOGO_SRC = "/woodland flooring logo full version.jpg";
+const LOGO_SRC = "/woodlandflooring.jpg";
 
 export const getHomeContent = cache(async (): Promise<HomeContent> => {
   return {
